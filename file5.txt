@@ -1,5 +1,5 @@
 This is my second text file
 This is my text file for file5 on myFirstBranch1
 adding another modification to file 5
-Adding merge conflict
+Correct line of text
 
