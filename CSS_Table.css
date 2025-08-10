@@ -1,0 +1,21 @@
+table {
+	border: 1px solid silver;
+}
+
+td:hover {
+	background-color:skyblue;
+	color: black;
+	}
+
+tr, th {
+	background-color :lightgreen;
+	color :black;
+	}
+	
+tr, td {
+	background-color :red;
+	color:black;
+	}
+	
+
+
